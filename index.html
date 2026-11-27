@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Setetes Harapan Kampus | Portal Kegiatan Donor Darah</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">+</span>
+        <div>
+          <h1 class="brand-title">Setetes Harapan Kampus</h1>
+          <p class="brand-subtitle">Aksi Kemanusiaan Donor Darah Mahasiswa &amp; Masyarakat Umum</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <ul>
+          <li><a href="#informasi">Informasi</a></li>
+          <li><a href="#jadwal">Jadwal &amp; Syarat</a></li>
+          <li><a href="#pendaftaran">Pendaftaran</a></li>
+          <li><a href="#daftar-peserta">Data Peserta</a></li>
+          <li><a href="#portal-peserta" class="nav-cta">Portal Peserta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Informasi Utama Kegiatan -->
+    <section id="informasi" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="pill-tag">Sabtu, 12 Desember 2026 &bull; Aula Utama Kampus</span>
+          <h2>Satu Kantong Darah Anda, Nyawa Bagi Sesama</h2>
+          <p>
+            Unit Kegiatan Mahasiswa Korps Sukarela (KSR) bekerja sama dengan Unit Donor Darah (UDD) PMI menyelenggarakan kegiatan donor darah terbuka bagi sivitas akademika dan masyarakat umum. Daftarkan diri Anda dan pilih sesi kedatangan agar proses skrining berjalan tertib tanpa antre panjang.
+          </p>
+          <div class="hero-actions">
+            <a href="#pendaftaran" class="btn btn-primary">Daftar Donor Darah</a>
+            <a href="#jadwal" class="btn btn-outline">Lihat Sesi &amp; Syarat</a>
+          </div>
+          <dl class="event-highlights">
+            <div>
+              <dt>Lokasi</dt>
+              <dd>Aula Gedung Rektorat Lt. 1, Denpasar</dd>
+            </div>
+            <div>
+              <dt>Waktu</dt>
+              <dd>08.00 – 14.00 WITA</dd>
+            </div>
+            <div>
+              <dt>Target Kantong</dt>
+              <dd>150 Kantong Darah</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-media" aria-label="Ilustrasi dan Panduan Audio Donor Darah">
+          <figure class="illustration-card">
+            <svg viewBox="0 0 420 250" role="img" aria-label="Ilustrasi kampanye donor darah kampus" class="donor-svg">
+              <defs>
+                <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fff1f2" />
+                  <stop offset="100%" stop-color="#ffe4e6" />
+                </linearGradient>
+                <linearGradient id="dropGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#e11d48" />
+                  <stop offset="100%" stop-color="#9f1239" />
+                </linearGradient>
+              </defs>
+              <rect width="420" height="250" rx="16" fill="url(#bgGrad)" />
+              <circle cx="350" cy="52" r="36" fill="#fecdd3" opacity="0.6" />
+              <circle cx="72" cy="200" r="44" fill="#fecdd3" opacity="0.5" />
+              <!-- Tetesan Darah Utama -->
+              <path d="M210 38 C210 38 158 106 158 144 C158 173 181 196 210 196 C239 196 262 173 262 144 C262 106 210 38 210 38 Z" fill="url(#dropGrad)" />
+              <!-- Simbol Palang Putih -->
+              <rect x="202" y="118" width="16" height="46" rx="4" fill="#ffffff" />
+              <rect x="187" y="133" width="46" height="16" rx="4" fill="#ffffff" />
+              <!-- Garis Detak Jantung -->
+              <polyline points="45,145 115,145 128,122 142,168 154,145 266,145 278,125 292,164 304,145 375,145" fill="none" stroke="#be123c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" />
+              <text x="210" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#881337">
+                DONOR DARAH KAMPUS &bull; SEHAT &amp; PEDULI
+              </text>
+            </svg>
+            <figcaption>Poster Digital Resmi Kegiatan Donor Darah Kampus 2026</figcaption>
+          </figure>
+
+          <div class="audio-box">
+            <p class="audio-title">Audio Pengumuman &amp; Panduan Singkat Persiapan Donor</p>
+            <p class="audio-desc">Dengarkan nada pengingat &amp; informasi persiapan sebelum mengisi formulir pendaftaran.</p>
+            <button type="button" id="btnPlayGuide" class="btn btn-secondary btn-sm">
+              Putar Suara Panduan Persiapan
+            </button>
+            <p id="audioStatus" class="audio-status" aria-live="polite">
+              Tip: Pastikan sudah sarapan dan tidur minimal 5 jam sebelum jadwal kedatangan.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Jadwal Sesi & Persyaratan -->
+    <section id="jadwal" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Jadwal Sesi Kedatangan &amp; Persyaratan Pendonor</h2>
+          <p>Pilih sesi kedatangan yang sesuai dengan jadwal aktivitas Anda agar pemeriksaan hemoglobin dan tekanan darah berlangsung lancar.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <span class="session-badge">Sesi 1 &bull; Pagi Awal</span>
+            <h3>08.00 – 09.30 WITA</h3>
+            <p>Direkomendasikan bagi dosen, staf kampus, dan mahasiswa yang memiliki jadwal kuliah siang.</p>
+            <ul class="check-list">
+              <li>Kuota: 40 Peserta</li>
+              <li>Meja Skrining 1 &amp; 2</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="session-badge">Sesi 2 &bull; Pagi Menjelang Siang</span>
+            <h3>09.30 – 11.00 WITA</h3>
+            <p>Sesi reguler untuk mahasiswa dan peserta umum setelah sarapan pagi.</p>
+            <ul class="check-list">
+              <li>Kuota: 45 Peserta</li>
+              <li>Meja Skrining 1, 2 &amp; 3</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="session-badge">Sesi 3 &bull; Tengah Hari</span>
+            <h3>11.00 – 12.30 WITA</h3>
+            <p>Sesi khusus bagi pengunjung umum dan mahasiswa yang selesai kelas pagi.</p>
+            <ul class="check-list">
+              <li>Kuota: 35 Peserta</li>
+              <li>Meja Skrining 1 &amp; 2</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="session-badge">Sesi 4 &bull; Siang</span>
+            <h3>12.30 – 14.00 WITA</h3>
+            <p>Sesi penutup kegiatan sebelum tim UDD PMI melakukan pengepakan kantong darah.</p>
+            <ul class="check-list">
+              <li>Kuota: 30 Peserta</li>
+              <li>Meja Skrining 1 &amp; 2</li>
+            </ul>
+          </article>
+        </div>
+
+        <article class="requirements-banner">
+          <h3>Syarat Umum Calon Pendonor Darah</h3>
+          <div class="req-grid">
+            <div><strong>Usia &amp; Berat Badan:</strong> Usia 17–60 tahun dengan berat badan minimal 45 kg.</div>
+            <div><strong>Kondisi Fisik:</strong> Sehat jasmani, tekanan darah normal, dan kadar Hb 12,5–17 g/dL.</div>
+            <div><strong>Istirahat &amp; Makan:</strong> Tidur minimal 5 jam dan sudah makan sebelum donor.</div>
+            <div><strong>Interval Donor:</strong> Minimal 2,5–3 bulan sejak donor darah terakhir.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Form Pendaftaran Peserta (Variasi Khusus NIM 250040150) -->
+    <section id="pendaftaran" class="section">
+      <div class="container form-layout">
+        <div class="form-intro">
+          <h2>Formulir Pendaftaran Donor Darah</h2>
+          <p>
+            Lengkapi data diri, pilih <strong>jadwal kedatangan</strong>, dan cantumkan kontak aktif Anda. Panitia akan mengirimkan nomor antrean digital serta pengingat jadwal ke kontak yang terdaftar.
+          </p>
+          <div class="contact-reminder-box">
+            <strong>Perhatian Pengisian Kontak:</strong>
+            <p>
+              Pastikan nomor WhatsApp/HP dan alamat email Anda aktif serta ditulis dengan benar agar konfirmasi jadwal kedatangan tidak terkendala.
+            </p>
+          </div>
+        </div>
+
+        <form id="registrationForm" class="card-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Nama Lengkap <span class="required">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Contoh: Dwi Alfian Ferdiansah" required />
+              <small class="error-msg" id="err-fullName"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="identityNumber">NIM / Nomor KTP <span class="required">*</span></label>
+              <input type="text" id="identityNumber" name="identityNumber" placeholder="Contoh: 250040150" required />
+              <small class="error-msg" id="err-identityNumber"></small>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="participantCategory">Kategori Peserta <span class="required">*</span></label>
+              <select id="participantCategory" name="participantCategory" required>
+                <option value="">-- Pilih Kategori --</option>
+                <option value="Mahasiswa">Mahasiswa</option>
+                <option value="Dosen / Staf Kampus">Dosen / Staf Kampus</option>
+                <option value="Masyarakat Umum">Masyarakat Umum</option>
+              </select>
+              <small class="error-msg" id="err-participantCategory"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="bloodType">Golongan Darah <span class="required">*</span></label>
+              <select id="bloodType" name="bloodType" required>
+                <option value="">-- Pilih Golongan Darah --</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+                <option value="Belum Tahu">Belum Tahu (Cek di Lokasi)</option>
+              </select>
+              <small class="error-msg" id="err-bloodType"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="arrivalSchedule">Pilihan Jadwal Kedatangan <span class="required">*</span></label>
+            <select id="arrivalSchedule" name="arrivalSchedule" required>
+              <option value="">-- Pilih Jadwal Kedatangan Anda --</option>
+              <option value="Sesi 1 (08.00 - 09.30 WITA)">Sesi 1 (08.00 - 09.30 WITA)</option>
+              <option value="Sesi 2 (09.30 - 11.00 WITA)">Sesi 2 (09.30 - 11.00 WITA)</option>
+              <option value="Sesi 3 (11.00 - 12.30 WITA)">Sesi 3 (11.00 - 12.30 WITA)</option>
+              <option value="Sesi 4 (12.30 - 14.00 WITA)">Sesi 4 (12.30 - 14.00 WITA)</option>
+            </select>
+            <small class="error-msg" id="err-arrivalSchedule"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Nomor WhatsApp / HP Aktif <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="Contoh: 081234567890" required />
+              <small class="field-hint">Pastikan nomor aktif untuk menerima pesan konfirmasi panitia.</small>
+              <small class="error-msg" id="err-phone"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Alamat Email Aktif <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="Contoh: nama@kampus.ac.id" required />
+              <small class="field-hint">Pastikan penulisan email benar agar bukti pendaftaran terkirim.</small>
+              <small class="error-msg" id="err-email"></small>
+            </div>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="healthConfirm" name="healthConfirm" required />
+              <span>Saya menyatakan sedang dalam kondisi sehat dan data kontak yang saya isi sudah benar.</span>
+            </label>
+            <small class="error-msg" id="err-healthConfirm"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Kirim Pendaftaran Donor Darah</button>
+          <div id="formFeedback" class="feedback-banner" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Tabel Data Pendaftaran -->
+    <section id="daftar-peserta" class="section section-alt">
+      <div class="container">
+        <div class="table-header-bar">
+          <div>
+            <h2>Daftar Peserta Terdaftar</h2>
+            <p>Data pendaftaran tersimpan secara lokal di browser dan diperbarui otomatis setelah formulir dikirim.</p>
+          </div>
+          <div class="filter-box">
+            <label for="filterSchedule">Filter Jadwal:</label>
+            <select id="filterSchedule">
+              <option value="ALL">Semua Sesi Kedatangan</option>
+              <option value="Sesi 1 (08.00 - 09.30 WITA)">Sesi 1 (08.00 - 09.30 WITA)</option>
+              <option value="Sesi 2 (09.30 - 11.00 WITA)">Sesi 2 (09.30 - 11.00 WITA)</option>
+              <option value="Sesi 3 (11.00 - 12.30 WITA)">Sesi 3 (11.00 - 12.30 WITA)</option>
+              <option value="Sesi 4 (12.30 - 14.00 WITA)">Sesi 4 (12.30 - 14.00 WITA)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>No. Antrean</th>
+                <th>Nama Lengkap</th>
+                <th>Kategori</th>
+                <th>Gol. Darah</th>
+                <th>Jadwal Kedatangan</th>
+                <th>Kontak Terverifikasi</th>
+              </tr>
+            </thead>
+            <tbody id="participantsTableBody">
+              <!-- Diisi dinamis oleh app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Login Simulasi & Dashboard Peserta -->
+    <section id="portal-peserta" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Portal Peserta &amp; Autentikasi Simulasi</h2>
+          <p>Masuk menggunakan akun demo untuk memeriksa detail tiket kedatangan, status sesi, dan data pendaftaran Anda.</p>
+        </div>
+
+        <div class="portal-grid">
+          <!-- Panel Login -->
+          <div id="loginPanel" class="portal-card">
+            <h3>Masuk ke Akun Peserta</h3>
+            <p class="demo-info">
+              <strong>Kredensial Demo:</strong><br />
+              Email: <code>peserta.donor@kampus.ac.id</code> | Sandi: <code>Donor2026!</code><br />
+              atau Email: <code>dwialfian@kampus.ac.id</code> | Sandi: <code>Kampus250040150</code>
+            </p>
+
+            <form id="loginForm" novalidate>
+              <div class="form-group">
+                <label for="loginEmail">Email Peserta</label>
+                <input type="email" id="loginEmail" placeholder="peserta.donor@kampus.ac.id" required />
+              </div>
+
+              <div class="form-group">
+                <label for="loginPassword">Kata Sandi Demo</label>
+                <input type="password" id="loginPassword" placeholder="Masukkan kata sandi demo" required />
+              </div>
+
+              <button type="submit" id="btnLogin" class="btn btn-primary btn-full">Masuk (Simulasi Async)</button>
+              <div id="loginFeedback" class="feedback-banner" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Panel Dashboard Peserta (Menangani kondisi belum login & sudah login) -->
+          <div class="portal-card dashboard-card">
+            <div id="noSessionView" class="empty-session">
+              <span class="status-pill status-locked">Sesi Belum Tersedia</span>
+              <h3>Akses Dashboard Peserta Terkunci</h3>
+              <p>
+                Anda belum masuk atau sesi login telah berakhir. Silakan lakukan login menggunakan kredensial demo di samping untuk melihat status tiket dan data pendaftaran Anda.
+              </p>
+            </div>
+
+            <div id="activeSessionView" class="active-session hidden">
+              <div class="session-top">
+                <div>
+                  <span class="status-pill status-active">Sesi Aktif</span>
+                  <h3 id="userDisplayName">Nama Peserta</h3>
+                  <p id="userDisplayEmail" class="muted-text"></p>
+                </div>
+                <button type="button" id="btnLogout" class="btn btn-outline btn-sm">Logout</button>
+              </div>
+
+              <div class="token-box">
+                <strong>Token Sesi Dummy (sessionStorage):</strong>
+                <code id="sessionTokenDisplay">-</code>
+                <small>Catatan keamanan: Token ini hanya simulasi pembelajaran sisi klien dan bukan autentikasi produksi.</small>
+              </div>
+
+              <div id="userRegistrationSummary" class="user-summary-box">
+                <!-- Diisi dinamis berdasarkan pendaftaran di localStorage -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Portal Kegiatan Donor Darah Kampus 2026</strong>
+        <p>Dikembangkan oleh Dwi Alfian Ferdiansah (NIM 250040150 &bull; Kelas VA254)</p>
+      </div>
+      <p class="footer-note">Tugas 1 Pengembangan Web Sisi Klien &bull; HTML, CSS &amp; JavaScript Native</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
